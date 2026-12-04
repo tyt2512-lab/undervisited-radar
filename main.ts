@@ -118,8 +118,8 @@ function scoreGame(g: Game): number {
     0.6 * fav * 10 +
     0.9 * sess +
     1.47 * mono -
-    1.69 * spike -
-    4.37 * fade -
+    1.65 * spike -
+    4.40 * fade -
     0.42 * log1p(need) -
     0.62 * Math.log(Math.max(g.days_since_release, 1)) -
     0.81 * isNew
